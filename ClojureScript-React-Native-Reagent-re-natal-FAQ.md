@@ -1,4 +1,6 @@
-## What is the `:>` operator I keep seeing?
+This page is intended to collect common gotchas encountered when working with re-natal and CLJSRN. Feel free to add information below.
+
+## What is this `:>` operator I keep seeing?
 
 The bird bec operator (colon-larger-than) is Reagent syntax for native React interop.
 
