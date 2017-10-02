@@ -1,4 +1,4 @@
-This page is intended to collect common gotchas encountered when working with re-natal and CLJSRN. Feel free to add information below.
+This page is intended to collect common gotchas encountered when working with re-natal and [CLJSRN](http://cljsrn.org). Feel free to add information below.
 
 ## What is this `:>` operator I keep seeing?
 
