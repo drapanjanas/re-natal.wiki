@@ -22,7 +22,7 @@ is functionally equivalent to
 
 If you see the error message `Objects are not valid as a React child`, the reason may be that you're passing a ClojureScript function as a render-item callback prop to a React Native component.
 
-Often this problem is encountered with [FlatList or ListView](https://facebook.github.io/react-native/docs/listview.html) components. The `render-item` function used with these components is expected to return a React element. The fix, then, is to use Reagent's [as-elemtn](http://blog.ducky.io/reagent-docs/0.6.0-alpha2/reagent.core.html#var-as-element) function:
+Often this problem is encountered with [FlatList or ListView](https://facebook.github.io/react-native/docs/listview.html) components. The `render-item` function used with these components is expected to return a React element. The fix, then, is to use Reagent's [as-element](http://blog.ducky.io/reagent-docs/0.6.0-alpha2/reagent.core.html#var-as-element) function:
 
 ```
 ;; incorrect
