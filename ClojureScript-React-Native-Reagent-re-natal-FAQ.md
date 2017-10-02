@@ -15,3 +15,19 @@ is functionally equivalent to
 
 [view props ...]
 ```
+
+## Objects are not valid as a React child
+
+If you see the error message `Objects are not valid as a React child`, the reason may be that you're passing a ClojureScript function as a render-item callback prop to a React Native component.
+
+Often this problem is encountered with [FlatList or ListView](https://facebook.github.io/react-native/docs/listview.html) components. The fix is to use the [as-elemtn](http://blog.ducky.io/reagent-docs/0.6.0-alpha2/reagent.core.html#var-as-element) function:
+
+```
+;; incorrect
+[flat-list {:data #js["one" "two" "three"]
+            :render-item (fn [item] [text item])}]
+
+;; correct
+[flat-list {:data #js["one" "two" "three"]
+            :render-item (fn [item] (r/as-element [text item]))}]
+```
