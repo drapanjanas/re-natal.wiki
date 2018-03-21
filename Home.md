@@ -1,1 +1,1 @@
-See the [FAQ](https://github.com/drapanjanas/re-natal/wiki/ClojureScript-React-Native-Reagent-re-natal-FAQ)
+See the [FAQ](https://github.com/drapanjanas/re-natal/wiki/FAQ)
