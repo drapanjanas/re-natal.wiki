@@ -31,5 +31,5 @@ Often this problem is encountered with [FlatList or ListView](https://facebook.g
 
 ;; correct
 [flat-list {:data #js["one" "two" "three"]
-            :render-item (fn [item] (r/as-element [text item]))}]
+            :render-item (fn [item] (r/as-element [text (.-item item)]))}]
 ```
